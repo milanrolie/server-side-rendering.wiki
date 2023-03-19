@@ -41,11 +41,41 @@ app.get('/', async function (request, response) {
 });
 ```
 
-Door deze code wordt de API ingeladen in
+Door deze code wordt de API ingeladen in de website. Deze data gebruik ik vervolgens om de loopjes te maken voor de score en de spelers. De spelers kun je zien in de code hieronder. 
+````
+<div class="main-wrapper">
+    <div class="left-player-wrapper main-wrapper-items">
+      <% data1.team1Players.forEach(player => { %> <%# Player card %>
+      <article id="<%= player.playerId %>" class="player-line">
+        <div class="player-info">
+          <h4>
+            <span class="jersey-number"><%= player.jerseyNumber %></span> <%=
+            player.name %>
+          </h4>
+          <div class="dots">
+            <div class="dot green-dot"></div>
+            <div class="dot blue-dot"></div>
+            <div class="dot red-dot"></div>
+            <div class="dot yellow-dot"></div>
+          </div>
+        </div>
+      </article>
+      <% }) %>
+    </div>
+````
+In deze loop kun je alle gegevens van de spelers zien in een oogopslag. Dit is fijn voor de commentatoren. 
+<img width="460" alt="image" src="https://user-images.githubusercontent.com/112857190/226206078-70e4dc6c-58f2-4751-8a42-ba5ad5af584e.png">
+
 
 ## Integreren
+Mijn website is gemaakt in Node.JS, hierdoor kan GitHub Pages de website niet gebruikt worden. Door middel van Cyclic wordt "npm start" uitgevoerd in de serveromgeving, waardoor je de website kunt bekijken.
 
 ## Testen 
+Ik heb meerdere tests uitgevoerd om te kijken of mijn website voldoet aan de juiste eisen. Na de tests heb ik aanpassingen doorgevoerd om de website toegankelijk te maken met de juiste HTML.
+
+<img width="833" alt="image" src="https://user-images.githubusercontent.com/112857190/226205880-5c2fb87f-ef92-421a-9347-a367d98c595d.png">
+<img width="1366" alt="image" src="https://user-images.githubusercontent.com/112857190/226205892-261522e6-ead1-4712-b5e0-71f5517e47ca.png">
+
 
 
 
