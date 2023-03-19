@@ -20,9 +20,28 @@ Voordat ik mijn schetsen maak, zoek ik altijd eerst op het internet naar wat de 
 
 <img width="1334" alt="image" src="https://user-images.githubusercontent.com/112857190/226204814-d432ec94-9a21-4ba0-8395-c93d2f63c411.png">
 <img width="1431" alt="image" src="https://user-images.githubusercontent.com/112857190/226204869-f40517d9-76b2-4e37-b50b-35b4f29c89c9.png">
+<img width="1312" alt="image" src="https://user-images.githubusercontent.com/112857190/226204919-a74bd95e-3189-4b82-bed1-73483c746189.png">
 
+Deze inspiratie heb ik gebruikt om te starten met mijn project. Hier haal ik ontzettend veel goede ideeën uit om mijn project te realiseren.
 
 ## Bouwen 
+Om te beginnen met bouwen heb ik eerst een skelet neergezet waar ik op door wilde werken. Door dit te doen kon ik alle data die ik moest verwerken organiseren in de pagina. Hier ben ik steeds verder op door gaan bouwen door meer data in te vullen. De data die ik gebruikt komt uit een API van UltiTV. Deze geeft weer hoe het verloop van een wedstrijd er uit ziet en wat er allemaal gebeurt. 
+
+```
+const urls = [
+  'https://raw.githubusercontent.com/fdnd-agency/ultitv/main/api/game/943.json',
+  'https://raw.githubusercontent.com/fdnd-agency/ultitv/main/api/game/943/statistics.json'
+];
+
+app.get('/', async function (request, response) {
+  const [data1, data2] = await Promise.all(urls.map(fetchJson));
+  const data = {data1, data2};
+  response.render('index', data);
+  console.log(data)
+});
+```
+
+Door deze code wordt de API ingeladen in
 
 ## Integreren
 
