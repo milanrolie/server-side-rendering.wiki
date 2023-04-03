@@ -1,6 +1,9 @@
 ## Analyseren
 
-Ik ben met de opdrachtgever gaan zitten om het project te bespreken. Het gesprek was met Milan en Tom van UltiTV. Zij hebben mij uitgelegd wat Om er achter te komen wat de opdrachtgever wilde heb ik meerdere technieken gebruikt om er achter te komen wat uiteindelijk de opdracht was. 
+Ik ben met de opdrachtgever gaan zitten om het project te bespreken. Het gesprek was met Milan en Tom van UltiTV. Zij hebben mij uitgelegd wat Om er achter te komen wat de opdrachtgever wilde heb ik meerdere technieken gebruikt om er achter te komen wat uiteindelijk de opdracht was.
+
+<img width="635" alt="image" src="https://user-images.githubusercontent.com/112857190/229439438-d35b4efb-ff9c-4637-a7f7-6c2bee60facf.png">
+ 
 
 ### Analyseren, luisteren en observeren
 Ik ben door Milan en Tom gebrieft over de opdracht, hierbij hebben zij globaal verteld wat UltiTV in hield en wat zij graag in de opdracht wilde zien. Omdat er veel te vertellen was was het moeilijk te begrijpen wat voor ons de opdracht was. UltiTV had zelf andere ideeën dan dat de opleiding FDND had bedacht. Dit zorgde voor verwarring bij mij. Uiteindelijk heb ik hiervoor een andere techniek gebruikt om er achter te komen wat er wel moest gebeuren. 
